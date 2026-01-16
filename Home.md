@@ -52,7 +52,7 @@ In order to understand the rather extensive library of the project, please refer
 <img width="485" height="365" alt="Skärmavbild 2026-01-16 kl  10 17 26" src="https://github.com/user-attachments/assets/74b4bb87-3e0c-4f31-b53d-a68988d2d5ad" />
 
 
-##Future work
+## Future work
 Due to the limitations the work group faced during the course, the results are not aligned with the initial expectations of the team. The team did not have the time, financial support nor workplace to create a physical prototype. Furthermore, these limitations hindered the work group from fully developing subsystems in the architecture and testing the suggested software. 
 
 Thus, the future work of this project, whilst aligned with the limitations, is to develop a physical prototype and ensure the functionality of the intended software. Furthermore, the docking station of the drone at the base and optimizing the path-planning should be studied in future work.  
